@@ -175,9 +175,6 @@
   text-shadow: 2px 2px 0 var(--accent-color);
 }
 @media (width >= 768px) {
-  .page {
-    --page-padding: 20px;
-  }
   .header,
   .footer {
     min-block-size: 1024px;
